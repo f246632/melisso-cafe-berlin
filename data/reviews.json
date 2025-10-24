@@ -1,0 +1,33 @@
+{
+  "google_rating": "3.9/5",
+  "total_reviews": "31",
+  "source": "Restaurant Guru",
+  "reviews": [
+    {
+      "author": "Regular Customer",
+      "rating": 4,
+      "text": "Gemütliches, familiengeführtes Café mit fairen Preisen. Die Atmosphäre ist einladend und der Service freundlich.",
+      "date": "2024"
+    },
+    {
+      "author": "Berlin Local",
+      "rating": 4,
+      "text": "Great local spot for coffee and pastries. Also convenient as a DHL Paketshop. The variety of teas is impressive!",
+      "date": "2024"
+    },
+    {
+      "author": "Coffee Enthusiast",
+      "rating": 4,
+      "text": "Guter Kaffee und frische Backwaren. Perfect for breakfast or a quick coffee break in Reinickendorf.",
+      "date": "2024"
+    }
+  ],
+  "features": [
+    "Große Auswahl an Teesorten",
+    "Guter Kaffee",
+    "Frühstück",
+    "Allein speisen",
+    "DHL Paketshop",
+    "Familiengeführt"
+  ]
+}

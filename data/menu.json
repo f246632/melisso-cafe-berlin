@@ -1,0 +1,118 @@
+{
+  "categories": [
+    {
+      "name": "Kaffee & Espresso",
+      "name_en": "Coffee & Espresso",
+      "items": [
+        {
+          "name": "Espresso",
+          "description": "Klassischer italienischer Espresso",
+          "price": "2.50"
+        },
+        {
+          "name": "Cappuccino",
+          "description": "Espresso mit aufgeschäumter Milch",
+          "price": "3.50"
+        },
+        {
+          "name": "Latte Macchiato",
+          "description": "Geschichteter Milchkaffee",
+          "price": "3.80"
+        },
+        {
+          "name": "Americano",
+          "description": "Espresso mit heißem Wasser",
+          "price": "3.00"
+        },
+        {
+          "name": "Café Crème",
+          "description": "Verlängerter Kaffee",
+          "price": "3.20"
+        }
+      ]
+    },
+    {
+      "name": "Tee & Heißgetränke",
+      "name_en": "Tea & Hot Beverages",
+      "items": [
+        {
+          "name": "Schwarzer Tee",
+          "description": "Große Auswahl klassischer Schwarztees",
+          "price": "2.80"
+        },
+        {
+          "name": "Grüner Tee",
+          "description": "Verschiedene Grünteesorten",
+          "price": "2.80"
+        },
+        {
+          "name": "Kräutertee",
+          "description": "Frische Kräuterteemischungen",
+          "price": "2.80"
+        },
+        {
+          "name": "Früchtetee",
+          "description": "Aromatische Früchteteesorten",
+          "price": "2.80"
+        },
+        {
+          "name": "Heiße Schokolade",
+          "description": "Cremige heiße Schokolade",
+          "price": "3.50"
+        }
+      ]
+    },
+    {
+      "name": "Frühstück & Backwaren",
+      "name_en": "Breakfast & Baked Goods",
+      "items": [
+        {
+          "name": "Croissant",
+          "description": "Frisches Buttercroissant",
+          "price": "2.20"
+        },
+        {
+          "name": "Brötchen",
+          "description": "Verschiedene frische Brötchen",
+          "price": "1.50"
+        },
+        {
+          "name": "Kuchen",
+          "description": "Hausgemachte Kuchen (täglich wechselnd)",
+          "price": "3.50"
+        },
+        {
+          "name": "Frühstücksangebot",
+          "description": "Kaffee + Brötchen mit Aufstrich",
+          "price": "5.90"
+        }
+      ]
+    },
+    {
+      "name": "Kalte Getränke",
+      "name_en": "Cold Beverages",
+      "items": [
+        {
+          "name": "Eiskaffee",
+          "description": "Erfrischender Eiskaffee",
+          "price": "4.20"
+        },
+        {
+          "name": "Eistee",
+          "description": "Hausgemachter Eistee",
+          "price": "3.50"
+        },
+        {
+          "name": "Softdrinks",
+          "description": "Cola, Fanta, Sprite, etc.",
+          "price": "2.50"
+        },
+        {
+          "name": "Säfte",
+          "description": "Verschiedene Fruchtsäfte",
+          "price": "3.00"
+        }
+      ]
+    }
+  ]
+}
